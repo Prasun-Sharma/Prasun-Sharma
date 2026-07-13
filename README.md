@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Prasun Sharma 👋
 
-<!--
-**Prasun-Sharma/Prasun-Sharma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Aspiring ML Engineer | Currently learning Data Science
+🐍 Python | Pandas | NumPy | SQL
+📍 India
+🔗 🔗 [LinkedIn](https://www.linkedin.com/in/prasun-sharma-098aa4173/)
 
-Here are some ideas to get you started:
+## 🚀 Currently Working On
+- Phase 1: Python + GitHub + Jupyter
+- Target: ML Engineer / MLOps Role
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Learning Path
+- ✅ Git + GitHub setup
+- 🔄 Python basics (In Progress)  
+- ⏳ NumPy + Pandas
+- ⏳ Machine Learning
+- ⏳ MLOps + Docker
